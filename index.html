@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Become a JioPC Partner | eCAPS</title>
+<meta name="description" content="eCAPS and Jio invite channel partners across South India to sell JioPC products and services. Register your interest today.">
+<meta property="og:title" content="Become a JioPC Partner with eCAPS">
+<meta property="og:description" content="Sell JioPC, the computer in the cloud, across South India. Register your interest.">
+<meta property="og:image" content="https://raw.githubusercontent.com/sureshg18/jiopc/main/jiopc-banner-hero.jpg">
+<style>
+:root{--ink:#1F1535;--deep:#2A0A66;--brand:#3B0A8F;--violet:#5B21B6;--soft:#F4EFFD;--line:#E0D6F5;--gold:#FFD166;--body:#3D3357;--muted:#5E5677}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;color:var(--body);background:#fff;font-size:17px;line-height:1.6}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--violet)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+h1,h2,h3{color:var(--deep);line-height:1.2;margin:0}
+.eyebrow{font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--violet);margin:0 0 10px}
+
+header.top{background:#fff;border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:16px;padding-bottom:16px}
+.logos{display:flex;align-items:center;gap:22px}
+.logos .sep{width:1px;height:34px;background:var(--line)}
+.navbtn{background:var(--brand);color:#fff;text-decoration:none;font-weight:700;padding:11px 20px;border-radius:8px;font-size:15px;white-space:nowrap}
+
+.hero{background:var(--brand);color:#fff;padding:64px 0 72px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:56px;align-items:start}
+.hero .eyebrow{color:var(--gold)}
+.hero h1{color:#fff;font-size:clamp(34px,4.4vw,52px);margin-bottom:18px}
+.hero p.lead{font-size:19px;color:#E4D9FA;margin:0 0 26px;max-width:34em}
+.ticks{list-style:none;margin:0 0 28px;padding:0;display:grid;gap:12px}
+.ticks li{display:flex;gap:12px;align-items:flex-start;color:#fff;font-weight:600}
+.ticks svg{flex:none;margin-top:3px}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;max-width:520px}
+.stat{background:var(--deep);border-radius:12px;padding:16px 14px;text-align:center}
+.stat b{display:block;font-size:28px;line-height:1.1;color:var(--gold)}
+.stat span{font-size:14px;color:#E4D9FA}
+
+.card{background:#fff;border-radius:16px;padding:30px 30px 26px;color:var(--body);box-shadow:0 18px 40px rgba(20,5,60,.35)}
+.card h2{font-size:26px;margin-bottom:6px}
+.card .sub{margin:0 0 18px;font-size:15px;color:var(--muted)}
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 16px}
+.f{display:flex;flex-direction:column;gap:6px}
+.f.full{grid-column:1/-1}
+label,legend{font-size:14px;font-weight:700;color:var(--deep)}
+input[type=text],input[type=email],input[type=tel],select,textarea{width:100%;font:inherit;font-size:16px;padding:11px 12px;border:1.5px solid #C9BCE8;border-radius:8px;background:#fff;color:var(--ink)}
+textarea{resize:vertical}
+fieldset{border:0;margin:0;padding:0;grid-column:1/-1}
+.checks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 14px;margin-top:8px}
+.checks label,.consent label{font-weight:400;font-size:15px;color:var(--body);display:flex;gap:9px;align-items:flex-start}
+.checks input,.consent input{width:18px;height:18px;margin-top:3px;accent-color:var(--violet);flex:none}
+.hp{position:absolute;left:-9999px}
+.btn{grid-column:1/-1;background:var(--gold);color:var(--deep);border:0;border-radius:10px;font:inherit;font-weight:700;font-size:18px;padding:15px 20px;cursor:pointer;min-height:52px}
+.btn[disabled]{opacity:.6;cursor:wait}
+.note{grid-column:1/-1;margin:0;font-size:13px;color:var(--muted)}
+.msg{grid-column:1/-1;display:none;border-radius:10px;padding:14px 16px;font-weight:600}
+.msg.ok{display:block;background:#E8F7EE;color:#14532D;border:1.5px solid #86C9A0}
+.msg.err{display:block;background:#FDECEC;color:#8A1C1C;border:1.5px solid #E5A3A3}
+
+section.block{padding:72px 0}
+section.alt{background:var(--soft)}
+.block h2{font-size:clamp(28px,3.2vw,38px);margin-bottom:14px}
+.block .intro{max-width:46em;margin:0 0 32px}
+.banner{border-radius:16px;overflow:hidden;border:1px solid var(--line)}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:32px}
+.way{background:#fff;border:2px solid var(--line);border-radius:16px;overflow:hidden}
+.way h3{background:var(--violet);color:#fff;text-align:center;padding:14px;font-size:22px}
+.way div{padding:22px 24px}
+.way p{margin:0 0 12px;font-weight:700;color:var(--deep)}
+.way ul{margin:0;padding-left:20px}
+.adv{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px}
+.adv div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px 18px}
+.adv svg{margin-bottom:12px}
+.adv h3{font-size:18px;margin-bottom:6px}
+.adv p{margin:0;font-size:15px}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;counter-reset:s}
+.steps div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:26px 24px}
+.steps div::before{counter-increment:s;content:counter(s);display:flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:20px;background:var(--brand);color:#fff;font-weight:700;margin-bottom:14px}
+.steps h3{font-size:20px;margin-bottom:6px}
+.steps p{margin:0}
+.cta{background:var(--deep);color:#fff;text-align:center;padding:60px 0}
+.cta h2{color:#fff;font-size:clamp(26px,3vw,36px);margin-bottom:10px}
+.cta p{margin:0 0 24px;color:#E4D9FA}
+.cta a.go{display:inline-block;background:var(--gold);color:var(--deep);font-weight:700;text-decoration:none;padding:15px 32px;border-radius:10px;font-size:18px}
+footer{background:#170540;color:#D5C9EF;padding:36px 0;font-size:15px}
+footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+footer a{color:#fff}
+footer small{display:block;margin-top:14px;font-size:13px;color:#B8ABD8;max-width:60em}
+
+@media (max-width:980px){
+.hero .wrap{grid-template-columns:1fr;gap:36px}
+.adv{grid-template-columns:repeat(2,minmax(0,1fr))}
+.steps,.two{grid-template-columns:1fr}
+}
+@media (max-width:560px){
+body{font-size:16px}
+.logos{gap:14px}.logos img.e{width:112px}.logos img.j{width:96px}
+.navbtn{display:none}
+.hero{padding:40px 0 48px}
+form,.checks,.adv{grid-template-columns:1fr}
+.card{padding:24px 20px}
+section.block{padding:52px 0}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <div class="logos">
+      <img class="e" src="https://raw.githubusercontent.com/sureshg18/brand-assets/main/ecaps_logo_web.png" width="150" alt="eCAPS, Networking and Cybersecurity">
+      <span class="sep" aria-hidden="true"></span>
+      <img class="j" src="https://raw.githubusercontent.com/sureshg18/brand-assets/main/Jio%20PC%20Logo.png" width="124" alt="JioPC">
+    </div>
+    <a class="navbtn" href="#register">Register Interest</a>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Partner invitation · South India</p>
+      <h1>Become a JioPC partner with eCAPS</h1>
+      <p class="lead">eCAPS and Jio invite channel partners across South India to sell JioPC products and services. Tell us about your business and our team will contact you.</p>
+      <ul class="ticks">
+        <li><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#FFD166" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg>A cloud computer your customers can use on any internet connection</li>
+        <li><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#FFD166" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg>Two offerings to position: JioPC Box and JioPC App</li>
+        <li><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#FFD166" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg>A wide market: education, offices, healthcare, logistics and more</li>
+      </ul>
+      <div class="stats">
+        <div class="stat"><b>16 GB</b><span>RAM, up to</span></div>
+        <div class="stat"><b>1 TB</b><span>cloud storage, up to</span></div>
+        <div class="stat"><b>Any</b><span>internet connection</span></div>
+      </div>
+    </div>
+
+    <div class="card" id="register">
+      <h2>Register your interest</h2>
+      <p class="sub">Fields marked * are required. It takes about a minute.</p>
+      <form id="jiopc-form" novalidate>
+        <div class="f"><label for="name">Your name *</label><input id="name" name="name" type="text" required autocomplete="name"></div>
+        <div class="f"><label for="designation">Designation</label><input id="designation" name="designation" type="text" autocomplete="organization-title"></div>
+        <div class="f full"><label for="company">Company name *</label><input id="company" name="company" type="text" required autocomplete="organization"></div>
+        <div class="f"><label for="mobile">Mobile number *</label><input id="mobile" name="mobile" type="tel" required inputmode="numeric" pattern="[6-9][0-9]{9}" maxlength="10" placeholder="10-digit mobile" autocomplete="tel-national"></div>
+        <div class="f"><label for="email">Email ID *</label><input id="email" name="email" type="email" required autocomplete="email"></div>
+        <div class="f"><label for="city">City *</label><input id="city" name="city" type="text" required autocomplete="address-level2"></div>
+        <div class="f"><label for="state">State *</label>
+          <select id="state" name="state" required>
+            <option value="">Select state</option>
+            <option>Tamil Nadu</option><option>Karnataka</option><option>Kerala</option><option>Andhra Pradesh</option><option>Telangana</option><option>Puducherry</option><option>Other</option>
+          </select></div>
+        <div class="f"><label for="btype">Type of business *</label>
+          <select id="btype" name="business_type" required>
+            <option value="">Select type</option>
+            <option>IT reseller</option><option>System integrator</option><option>Retailer</option><option>Service provider</option><option>Consultant</option><option>Other</option>
+          </select></div>
+        <div class="f"><label for="interest">Interested in *</label>
+          <select id="interest" name="interest" required>
+            <option value="">Select</option>
+            <option>JioPC Box</option><option>JioPC App</option><option>Both</option>
+          </select></div>
+        <fieldset>
+          <legend>Customer segments you serve (optional)</legend>
+          <div class="checks">
+            <label><input type="checkbox" name="segments" value="Education and skilling centres">Education and skilling centres</label>
+            <label><input type="checkbox" name="segments" value="Small offices and businesses">Small offices and businesses</label>
+            <label><input type="checkbox" name="segments" value="Logistics and operations">Logistics and operations</label>
+            <label><input type="checkbox" name="segments" value="Healthcare centres">Healthcare centres</label>
+            <label><input type="checkbox" name="segments" value="Service centres and CSCs">Service centres and CSCs</label>
+            <label><input type="checkbox" name="segments" value="Hospitality and front desk">Hospitality and front desk</label>
+          </div>
+        </fieldset>
+        <div class="f full"><label for="message">Anything you would like to tell us? (optional)</label><textarea id="message" name="message" rows="3"></textarea></div>
+        <div class="hp" aria-hidden="true"><label for="website">Leave this empty</label><input id="website" name="website" type="text" tabindex="-1" autocomplete="off"></div>
+        <div class="f full consent"><label><input id="consent" type="checkbox" required>I agree that eCAPS may contact me about the JioPC partner opportunity. *</label></div>
+        <div id="msg" class="msg" role="status" aria-live="polite"></div>
+        <button class="btn" type="submit">Register Your Interest →</button>
+        <p class="note">We use these details only to contact you about the JioPC partner opportunity.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section class="block">
+  <div class="wrap">
+    <p class="eyebrow">What is JioPC?</p>
+    <h2>A full computer, delivered from Jio’s cloud</h2>
+    <p class="intro">The computing power and storage sit in the cloud, so your customer needs only a screen, a keyboard, a mouse and an internet connection. Businesses get performance, security and flexibility without the burden of expensive infrastructure.</p>
+    <div class="banner"><img src="https://raw.githubusercontent.com/sureshg18/jiopc/main/jiopc-banner-hero.jpg" width="1240" height="524" alt="JioPC: Your Computer in the Cloud. Two easy ways to access. A world of possibilities."></div>
+    <div class="two">
+      <div class="way"><h3>JioPC Box</h3><div><p>A compact device that turns any monitor into a computer.</p><ul><li>Connect a monitor, keyboard and mouse</li><li>Up to 16 GB RAM</li><li>Up to 1 TB cloud storage</li><li>Works on any internet connection</li></ul></div></div>
+      <div class="way"><h3>JioPC App</h3><div><p>Access JioPC through a browser on an existing laptop or desktop.</p><ul><li>No additional hardware</li><li>Up to 16 GB RAM</li><li>Up to 1 TB cloud storage</li><li>Works on any internet connection</li></ul></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="block alt">
+  <div class="wrap">
+    <p class="eyebrow">Advantages for your customers</p>
+    <h2>Five reasons it is easy to recommend</h2>
+    <p class="intro">JioPC helps customers digitise operations, reduce infrastructure cost and become AI-ready.</p>
+    <div class="adv">
+      <div><svg aria-hidden="true" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#5B21B6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18h10a4 4 0 0 0 .6-7.96A6 6 0 0 0 6.2 9.1 4.5 4.5 0 0 0 7 18z"/><path d="M12 16v-6m-2.5 2.5L12 10l2.5 2.5"/></svg><h3>Cloud-based power</h3><p>Computing runs in the cloud, not on the desk.</p></div>
+      <div><svg aria-hidden="true" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#5B21B6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v6c0 4.5-3 7.6-7 9-4-1.400-7-4.500-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg><h3>Built-in security</h3><p>Protection is part of the service.</p></div>
+      <div><svg aria-hidden="true" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#5B21B6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12a8 8 0 0 1 14-5l2 2M20 4v5h-5M20 12a8 8 0 0 1-14 5l-2-2M4 20v-5h5"/></svg><h3>Zero maintenance</h3><p>No local machine to repair or upgrade.</p></div>
+      <div><svg aria-hidden="true" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#5B21B6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4M9 10l2 2 4-4"/></svg><h3>Easy to set up</h3><p>Plug in the Box, or simply open a browser.</p></div>
+      <div><svg aria-hidden="true" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#5B21B6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="10" cy="6" rx="6" ry="2.500"/><path d="M4 6v5c0 1.400 2.700 2.500 6 2.500M4 11v5c0 1.400 2.700 2.500 6 2.500M16 6v3M19 12v8m-3-3l3 3 3-3"/></svg><h3>Lower infrastructure costs</h3><p>Less spent on hardware and upkeep.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="block">
+  <div class="wrap">
+    <p class="eyebrow">The opportunity for you</p>
+    <h2>A very large market, already in your customer base</h2>
+    <p class="intro">Every organisation that needs affordable, dependable computing is a prospect. JioPC suits a wide range of businesses and institutions.</p>
+    <div class="banner"><img src="https://raw.githubusercontent.com/sureshg18/jiopc/main/jiopc-banner-segments.jpg" width="1240" height="281" alt="Education and skilling centres, small offices and businesses, logistics and operations, healthcare centres, service centres and CSCs, hospitality and front desk"></div>
+  </div>
+</section>
+
+<section class="block alt">
+  <div class="wrap">
+    <p class="eyebrow">What happens next</p>
+    <h2 style="margin-bottom:28px">Three simple steps</h2>
+    <div class="steps">
+      <div><h3>Register</h3><p>Fill in the form with your business details.</p></div>
+      <div><h3>We contact you</h3><p>The eCAPS team calls or emails you to understand your market.</p></div>
+      <div><h3>Get briefed</h3><p>We share the JioPC partner details and the next steps.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>Join eCAPS and Jio in taking JioPC across South India</h2>
+    <p>Affordable. Accessible. Scalable.</p>
+    <a class="go" href="#register">Register Your Interest →</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><strong style="color:#fff">eCAPS Computers India Pvt. Ltd.</strong><br>
+      Email: <a href="mailto:sureshg@caps.in">sureshg@caps.in</a> · Mobile: <a href="tel:+919842272720">98422 72720</a><br>
+      <a href="https://www.caps.in">www.caps.in</a></div>
+    <div>More about JioPC: <a href="https://www.jio.com/jiopc">jio.com/jiopc</a></div>
+    <small>* Conditions apply. Specifications are “up to” figures and depend on the plan chosen. Jio and JioPC are trademarks of their respective owners.</small>
+  </div>
+</footer>
+
+<script>
+/* Paste your Google Apps Script web-app URL between the quotes to store
+   submissions in a Google Sheet. While it is empty, the form opens an
+   email to CONTACT_EMAIL with the details filled in. */
+const SCRIPT_URL = "";
+const CONTACT_EMAIL = "sureshg@caps.in";
+
+const form = document.getElementById("jiopc-form");
+const msg = document.getElementById("msg");
+const btn = form.querySelector(".btn");
+
+function show(kind, text){ msg.className = "msg " + kind; msg.textContent = text; }
+
+form.addEventListener("submit", function(e){
+  e.preventDefault();
+  if (form.website.value) return;
+  if (!form.checkValidity()){
+    show("err", "Please complete the required fields. The mobile number must be 10 digits.");
+    const bad = form.querySelector(":invalid"); if (bad) bad.focus();
+    return;
+  }
+  const segments = Array.from(form.querySelectorAll('input[name="segments"]:checked')).map(function(c){ return c.value; }).join(", ");
+  const data = {
+    campaign: "JioPC partner interest",
+    name: form.name.value.trim(),
+    designation: form.designation.value.trim(),
+    company: form.company.value.trim(),
+    mobile: form.mobile.value.trim(),
+    email: form.email.value.trim(),
+    city: form.city.value.trim(),
+    state: form.state.value,
+    region: form.city.value.trim() + ", " + form.state.value,
+    business_type: form.business_type.value,
+    interest: form.interest.value,
+    segments: segments,
+    message: form.message.value.trim()
+  };
+
+  if (!SCRIPT_URL){
+    const lines = ["Name: " + data.name, "Designation: " + data.designation, "Company: " + data.company,
+      "Mobile: " + data.mobile, "Email: " + data.email, "City: " + data.city, "State: " + data.state,
+      "Type of business: " + data.business_type, "Interested in: " + data.interest,
+      "Segments served: " + data.segments, "Message: " + data.message];
+    window.location.href = "mailto:" + CONTACT_EMAIL + "?subject=" + encodeURIComponent("JioPC partner interest - " + data.company) + "&body=" + encodeURIComponent(lines.join("\n"));
+    show("ok", "Your email app has opened with your details. Please press Send to complete your registration.");
+    return;
+  }
+
+  btn.disabled = true; btn.textContent = "Submitting…";
+  fetch(SCRIPT_URL, { method: "POST", mode: "no-cors", headers: { "Content-Type": "application/json" }, body: JSON.stringify(data) })
+    .then(function(){
+      form.reset();
+      show("ok", "Thank you for registering. The eCAPS team will contact you shortly.");
+    })
+    .catch(function(){
+      show("err", "We could not submit the form. Please email " + CONTACT_EMAIL + " instead.");
+    })
+    .finally(function(){ btn.disabled = false; btn.textContent = "Register Your Interest →"; });
+});
+</script>
+</body>
+</html>
