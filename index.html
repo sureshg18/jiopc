@@ -42,6 +42,7 @@ header.top .wrap{display:flex;align-items:center;justify-content:space-between;g
 .card{background:#fff;border-radius:16px;padding:30px 30px 26px;color:var(--body);box-shadow:0 18px 40px rgba(20,5,60,.35)}
 .card h2{font-size:26px;margin-bottom:6px}
 .card .sub{margin:0 0 18px;font-size:15px;color:var(--muted)}
+form[hidden]{display:none}
 form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 16px}
 .f{display:flex;flex-direction:column;gap:6px}
 .f.full{grid-column:1/-1}
@@ -57,6 +58,7 @@ fieldset{border:0;margin:0;padding:0;grid-column:1/-1}
 .btn[disabled]{opacity:.6;cursor:wait}
 .note{grid-column:1/-1;margin:0;font-size:13px;color:var(--muted)}
 .msg{grid-column:1/-1;display:none;border-radius:10px;padding:14px 16px;font-weight:600}
+.thanks{text-align:center;padding:26px 6px}.thanks svg{margin:0 auto 14px}.thanks h2{margin-bottom:12px}.thanks p{margin:0 0 12px}.thanks .sig{margin-top:20px;font-size:15px;color:var(--muted)}
 .msg.ok{display:block;background:#E8F7EE;color:#14532D;border:1.5px solid #86C9A0}
 .msg.err{display:block;background:#FDECEC;color:#8A1C1C;border:1.5px solid #E5A3A3}
 
@@ -181,6 +183,13 @@ section.block{padding:52px 0}
         <button class="btn" type="submit">Register Your Interest →</button>
         <p class="note">We use these details only to contact you about the JioPC partner opportunity.</p>
       </form>
+      <div id="thanks" class="thanks" hidden tabindex="-1" role="status" aria-live="polite">
+        <svg aria-hidden="true" width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="#1E8E4E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M7.5 12.500l3 3 6-6.500"/></svg>
+        <h2 id="thanks-title">Thank you!</h2>
+        <p>We have received your details. Thank you for your interest in partnering with eCAPS for JioPC.</p>
+        <p>Our team will contact you shortly with the next steps.</p>
+        <p class="sig">eCAPS Marketing Team<br><a href="mailto:sureshg@caps.in">sureshg@caps.in</a> · <a href="tel:+919842272720">98422 72720</a></p>
+      </div>
     </div>
   </div>
 </section>
@@ -257,7 +266,7 @@ section.block{padding:52px 0}
 /* Paste your Google Apps Script web-app URL between the quotes to store
    submissions in a Google Sheet. While it is empty, the form opens an
    email to CONTACT_EMAIL with the details filled in. */
-const SCRIPT_URL = "";
+const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbxbk0gsCUPftWtnpXmDzQfE2ZpJhw23RIqIhw2Wbk88QlXJYNXa6_nkQU3rD2o6da2WhQ/exec";
 const CONTACT_EMAIL = "sureshg@caps.in";
 
 const form = document.getElementById("jiopc-form");
@@ -304,8 +313,13 @@ form.addEventListener("submit", function(e){
   btn.disabled = true; btn.textContent = "Submitting…";
   fetch(SCRIPT_URL, { method: "POST", mode: "no-cors", headers: { "Content-Type": "application/json" }, body: JSON.stringify(data) })
     .then(function(){
-      form.reset();
-      show("ok", "Thank you for registering. The eCAPS team will contact you shortly.");
+      const t = document.getElementById("thanks");
+      document.getElementById("thanks-title").textContent = "Thank you, " + data.name + "!";
+      form.reset(); form.hidden = true;
+      document.querySelector("#register > h2").hidden = true;
+      document.querySelector("#register > .sub").hidden = true;
+      t.hidden = false; t.focus();
+      document.getElementById("register").scrollIntoView({ block: "center" });
     })
     .catch(function(){
       show("err", "We could not submit the form. Please email " + CONTACT_EMAIL + " instead.");
